@@ -1,14 +1,66 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ToolArabia — Saudi Arabia Tools | ToolArabia</title><meta name="description" content="Saudi money tools explained: end of service, Zakat, VAT and net salary, with links to the free calculators. Free, no sign-up, Arabic and English.">
-<style>body{margin:0;font-family:"IBM Plex Sans Arabic","Segoe UI",Tahoma,Arial,sans-serif;background:#fff;color:#17251d;line-height:1.8}
-header{background:#063e27;color:#fff;padding:28px 20px;text-align:center}header h1{font-family:Cairo,sans-serif;margin:0;font-size:1.9rem}
-header p{color:#ecd9a0;margin:6px 0 0}main{max-width:860px;margin:0 auto;padding:24px 18px 48px}
-.card{background:#f4f7f4;border:1px solid #dde6dd;border-radius:18px;padding:18px 20px;margin:16px 0}
-a{color:#0b5d3b;font-weight:700}h2{font-family:Cairo,sans-serif;color:#063e27}
-.btn{display:inline-block;background:#0b5d3b;color:#fff;padding:10px 18px;border-radius:11px;text-decoration:none;margin:4px}
-footer{text-align:center;color:#54645a;padding:20px;border-top:3px solid #c9a227}</style></head><body><header><h1>ToolArabia</h1><p>أدوات مجانية للشرق الأوسط · Free tools for the Middle East</p></header>
-<main><h2>ToolArabia — Saudi Arabia Tools</h2><div class="card"><p>Saudi money tools explained: end of service, Zakat, VAT and net salary, with links to the free calculators.</p><p dir="rtl" lang="ar">أدوات السعودية: نهاية الخدمة والزكاة وضريبة القيمة المضافة وصافي الراتب.</p></div>
-<div class="card"><h2>Start here</h2><a class="btn" href="https://toolarabia.com/en/end-of-service/saudi-arabia/">End of service Saudi</a><a class="btn" href="https://toolarabia.com/en/zakat/saudi-arabia/">Zakat Saudi</a><a class="btn" href="https://toolarabia.com/en/vat/saudi-arabia/">VAT Saudi</a></div>
-<div class="card"><p>ToolArabia is a free bilingual Arabic and English tools site for the whole Middle East: calculators, converters and everyday tools, no sign-up. For legal or financial decisions, always confirm the current rules on the official government pages of your country.</p>
-<p dir="rtl" lang="ar">ToolArabia موقع أدوات مجاني بالعربية والإنجليزية لكل الشرق الأوسط، بدون تسجيل. للقرارات القانونية أو المالية تأكد دائماً من القواعد الرسمية في بلدك.</p></div></main>
-<footer>ToolArabia · <a href="https://toolarabia.com/">toolarabia.com</a> · contact@toolarabia.com</footer></body></html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ToolArabia — Saudi Arabia Tools | أدوات السعودية</title>
+<meta name="description" content="Documentation hub for ToolArabia: end-of-service, Zakat, VAT, net salary, visa, Hijri and finance tools by country. Free, no sign-up, Arabic and English for the whole Middle East.">
+<link rel="canonical" href="https://toolarabia.netlify.app/">
+<link rel="icon" href="https://toolarabia.com/favicon.ico">
+<meta property="og:title" content="ToolArabia Docs — دليل الأدوات حسب الدولة">
+<meta property="og:description" content="Tool index by country: EOS, Zakat, VAT, salary, visa, Hijri. Free, Arabic and English.">
+<meta property="og:type" content="website">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:"IBM Plex Sans Arabic","Segoe UI",Tahoma,Arial,sans-serif;background:#fff;color:#17251d;line-height:1.8}
+header{background:linear-gradient(120deg,#063e27,#0b5d3b,#063e27);background-size:200% 200%;animation:grad 9s ease infinite;color:#fff;padding:44px 20px 34px;text-align:center;border-bottom:4px solid #c9a227}
+@keyframes grad{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+header h1{font-family:Cairo,"IBM Plex Sans Arabic",sans-serif;margin:0;font-size:2.4rem;animation:fadeDown .8s ease both}
+header p{color:#e8f2ec;margin:6px 0 0;animation:fadeDown .8s .15s ease both}
+@keyframes fadeDown{from{opacity:0;transform:translateY(-14px)}to{opacity:1;transform:none}}
+.stats{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:20px}
+.stat{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);border-radius:14px;padding:8px 20px;min-width:130px}
+.stat b{display:block;font-size:1.5rem;color:#ecd9a0}
+main{max-width:920px;margin:0 auto;padding:24px 18px 48px}
+.search{width:100%;padding:14px 18px;font-size:1.05rem;border:2px solid #0b5d3b;border-radius:14px;margin:8px 0 4px}
+.card{background:#f4f7f4;border:1px solid #dde6dd;border-radius:18px;padding:18px 22px;margin:16px 0;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(6,62,39,.14)}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.reveal.in{opacity:1;transform:none}
+a{color:#0b5d3b;font-weight:700;text-decoration:none}a:hover{text-decoration:underline}
+h2{font-family:Cairo,"IBM Plex Sans Arabic",sans-serif;color:#063e27;margin-top:0}
+ul.tools{list-style:none;margin:8px 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+li.tool{background:#fff;border:1px solid #dde6dd;border-radius:12px;padding:10px 14px;display:flex;justify-content:space-between;gap:10px;transition:border-color .2s,transform .2s}
+li.tool:hover{border-color:#c9a227;transform:scale(1.02)}
+li.tool .en{color:#54645a;font-weight:600}
+.btn{display:inline-block;background:#0b5d3b;color:#fff;padding:10px 18px;border-radius:11px;margin:4px;transition:transform .2s}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn.alt{background:#fff;color:#063e27;border:2px solid #0b5d3b}
+footer{text-align:center;color:#54645a;padding:20px;border-top:3px solid #c9a227}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style></head><body>
+<header><h1>ToolArabia</h1><p>أدوات مجانية للشرق الأوسط · Free tools for the Middle East</p>
+<div class="stats"><div class="stat"><b data-count="1093">0</b>tools · أداة</div><div class="stat"><b data-count="8">0</b>countries · دول</div><div class="stat"><b data-count="2">0</b>languages · لغتان</div><div class="stat"><b>0</b>sign-up · تسجيل</div></div></header>
+<main>
+<h2>Saudi Arabia tools — أدوات السعودية</h2>
+<p>Working or living in Saudi Arabia means a few calculations come up again and again: end-of-service gratuity when a contract ends, Zakat on savings and gold, VAT on invoices, net salary after deductions, and iqama and dependent fees at renewal time. This page collects the free ToolArabia calculators for each of those, in Arabic and English, with the Gulf neighbours alongside for comparison.</p>
+<p dir="rtl" lang="ar">العمل أو العيش في السعودية يعني حسابات تتكرر دائماً: مكافأة نهاية الخدمة عند انتهاء العقد، والزكاة على المدخرات والذهب، وضريبة القيمة المضافة على الفواتير، وصافي الراتب بعد الاستقطاعات، ورسوم الإقامة والمرافقين عند التجديد. هذه الصفحة تجمع حاسبات ToolArabia المجانية لكل ذلك بالعربية والإنجليزية.</p>
+<input class="search" id="q" type="search" placeholder="Search tools… ابحث عن أداة (e.g. iqama, زكاة, salary)" aria-label="Search tools">
+<p id="noresult" hidden>No tool matches — try another word. <span dir="rtl" lang="ar">لا توجد نتيجة، جرّب كلمة أخرى.</span></p>
+<section class="card reveal"><h2>Saudi money calculators <span dir="rtl" lang="ar">· حاسبات المال في السعودية</span></h2><ul class="tools"><li class="tool" data-name="end of service مكافأة نهاية الخدمة end-of-service/saudi-arabia"><a href="https://toolarabia.com/end-of-service/saudi-arabia/" hreflang="ar">مكافأة نهاية الخدمة</a><a class="en" href="https://toolarabia.com/en/end-of-service/saudi-arabia/" hreflang="en">End of service</a></li><li class="tool" data-name="zakat الزكاة zakat/saudi-arabia"><a href="https://toolarabia.com/zakat/saudi-arabia/" hreflang="ar">الزكاة</a><a class="en" href="https://toolarabia.com/en/zakat/saudi-arabia/" hreflang="en">Zakat</a></li><li class="tool" data-name="vat ضريبة القيمة المضافة vat/saudi-arabia"><a href="https://toolarabia.com/vat/saudi-arabia/" hreflang="ar">ضريبة القيمة المضافة</a><a class="en" href="https://toolarabia.com/en/vat/saudi-arabia/" hreflang="en">VAT</a></li><li class="tool" data-name="net salary صافي الراتب net-salary/saudi-arabia"><a href="https://toolarabia.com/net-salary/saudi-arabia/" hreflang="ar">صافي الراتب</a><a class="en" href="https://toolarabia.com/en/net-salary/saudi-arabia/" hreflang="en">Net salary</a></li><li class="tool" data-name="iqama fee رسوم الإقامة visa/saudi-iqama-fee"><a href="https://toolarabia.com/visa/saudi-iqama-fee/" hreflang="ar">رسوم الإقامة</a><a class="en" href="https://toolarabia.com/en/visa/saudi-iqama-fee/" hreflang="en">Iqama fee</a></li><li class="tool" data-name="dependent fee رسوم المرافقين visa/saudi-dependent-fee"><a href="https://toolarabia.com/visa/saudi-dependent-fee/" hreflang="ar">رسوم المرافقين</a><a class="en" href="https://toolarabia.com/en/visa/saudi-dependent-fee/" hreflang="en">Dependent fee</a></li><li class="tool" data-name="exit re-entry الخروج والعودة visa/saudi-exit-reentry"><a href="https://toolarabia.com/visa/saudi-exit-reentry/" hreflang="ar">الخروج والعودة</a><a class="en" href="https://toolarabia.com/en/visa/saudi-exit-reentry/" hreflang="en">Exit re-entry</a></li></ul></section><section class="card reveal"><h2>Working in the Gulf <span dir="rtl" lang="ar">· العمل في الخليج</span></h2><ul class="tools"><li class="tool" data-name="uae end of service نهاية الخدمة الإمارات end-of-service/uae"><a href="https://toolarabia.com/end-of-service/uae/" hreflang="ar">نهاية الخدمة الإمارات</a><a class="en" href="https://toolarabia.com/en/end-of-service/uae/" hreflang="en">UAE end of service</a></li><li class="tool" data-name="qatar end of service نهاية الخدمة قطر end-of-service/qatar"><a href="https://toolarabia.com/end-of-service/qatar/" hreflang="ar">نهاية الخدمة قطر</a><a class="en" href="https://toolarabia.com/en/end-of-service/qatar/" hreflang="en">Qatar end of service</a></li><li class="tool" data-name="kuwait end of service نهاية الخدمة الكويت end-of-service/kuwait"><a href="https://toolarabia.com/end-of-service/kuwait/" hreflang="ar">نهاية الخدمة الكويت</a><a class="en" href="https://toolarabia.com/en/end-of-service/kuwait/" hreflang="en">Kuwait end of service</a></li><li class="tool" data-name="uae vat القيمة المضافة الإمارات vat/uae"><a href="https://toolarabia.com/vat/uae/" hreflang="ar">القيمة المضافة الإمارات</a><a class="en" href="https://toolarabia.com/en/vat/uae/" hreflang="en">UAE VAT</a></li><li class="tool" data-name="uae net salary صافي الراتب الإمارات net-salary/uae"><a href="https://toolarabia.com/net-salary/uae/" hreflang="ar">صافي الراتب الإمارات</a><a class="en" href="https://toolarabia.com/en/net-salary/uae/" hreflang="en">UAE net salary</a></li><li class="tool" data-name="all end-of-service كل نهاية الخدمة end-of-service"><a href="https://toolarabia.com/end-of-service/" hreflang="ar">كل نهاية الخدمة</a><a class="en" href="https://toolarabia.com/en/end-of-service/" hreflang="en">All end-of-service</a></li></ul></section><section class="card reveal"><h2>Dates and Islamic tools <span dir="rtl" lang="ar">· أدوات التاريخ والإسلامية</span></h2><ul class="tools"><li class="tool" data-name="hijri converter محول التاريخ الهجري hijri"><a href="https://toolarabia.com/hijri/" hreflang="ar">محول التاريخ الهجري</a><a class="en" href="https://toolarabia.com/en/hijri/" hreflang="en">Hijri converter</a></li><li class="tool" data-name="white days الأيام البيض hijri/white-days"><a href="https://toolarabia.com/hijri/white-days/" hreflang="ar">الأيام البيض</a><a class="en" href="https://toolarabia.com/en/hijri/white-days/" hreflang="en">White days</a></li><li class="tool" data-name="prayer times مواقيت الصلاة prayer-times"><a href="https://toolarabia.com/prayer-times/" hreflang="ar">مواقيت الصلاة</a><a class="en" href="https://toolarabia.com/en/prayer-times/" hreflang="en">Prayer times</a></li><li class="tool" data-name="zakat al-fitr زكاة الفطر zakat/zakat-al-fitr"><a href="https://toolarabia.com/zakat/zakat-al-fitr/" hreflang="ar">زكاة الفطر</a><a class="en" href="https://toolarabia.com/en/zakat/zakat-al-fitr/" hreflang="en">Zakat al-Fitr</a></li><li class="tool" data-name="inheritance الميراث islamic/inheritance-mirath"><a href="https://toolarabia.com/islamic/inheritance-mirath/" hreflang="ar">الميراث</a><a class="en" href="https://toolarabia.com/en/islamic/inheritance-mirath/" hreflang="en">Inheritance</a></li></ul></section><section class="card reveal"><h2>More free tools <span dir="rtl" lang="ar">· المزيد من الأدوات المجانية</span></h2><ul class="tools"><li class="tool" data-name="finance المالية finance"><a href="https://toolarabia.com/finance/" hreflang="ar">المالية</a><a class="en" href="https://toolarabia.com/en/finance/" hreflang="en">Finance</a></li><li class="tool" data-name="converters المحولات convert"><a href="https://toolarabia.com/convert/" hreflang="ar">المحولات</a><a class="en" href="https://toolarabia.com/en/convert/" hreflang="en">Converters</a></li><li class="tool" data-name="age calculator حاسبة العمر age"><a href="https://toolarabia.com/age/" hreflang="ar">حاسبة العمر</a><a class="en" href="https://toolarabia.com/en/age/" hreflang="en">Age calculator</a></li><li class="tool" data-name="arabic tools أدوات عربية arabic"><a href="https://toolarabia.com/arabic/" hreflang="ar">أدوات عربية</a><a class="en" href="https://toolarabia.com/en/arabic/" hreflang="en">Arabic tools</a></li><li class="tool" data-name="all tools كل الأدوات "><a href="https://toolarabia.com//" hreflang="ar">كل الأدوات</a><a class="en" href="https://toolarabia.com/en//" hreflang="en">All tools</a></li></ul></section>
+<section class="card reveal"><h2>Before you calculate — قبل أن تحسب</h2>
+<p>Saudi rules are updated by official decisions, and fees can depend on your exact case: contract type and years of service for gratuity, residency status for iqama fees, and the Zakat base for business assets. Use the calculators to plan, then confirm the current rules on the official Saudi government pages before paying or signing anything.</p>
+<p dir="rtl" lang="ar">القواعد السعودية تُحدّث بقرارات رسمية، والرسوم قد تعتمد على حالتك الدقيقة: نوع العقد وسنوات الخدمة للمكافأة، وحالة الإقامة لرسوم الإقامة، ووعاء الزكاة لأصول الأعمال. استخدم الحاسبات للتخطيط، ثم تأكد من القواعد الحالية في الصفحات الحكومية السعودية الرسمية قبل الدفع أو التوقيع.</p>
+<a class="btn" href="https://toolarabia.com/">الموقع الرئيسي</a>
+<a class="btn alt" href="https://toolarabia.com/en/">All tools in English</a>
+<a class="btn alt" href="https://toolarabia.com/about/">About · من نحن</a>
+<a class="btn alt" href="https://toolarabia.com/contact/">Contact · تواصل</a>
+</section>
+</main>
+<footer>ToolArabia · <a href="https://toolarabia.com/">toolarabia.com</a> · <a href="mailto:contact@toolarabia.com">contact@toolarabia.com</a> · <a href="https://x.com/ToolArabia">X</a> · <a href="https://www.youtube.com/@ToolArabia">YouTube</a></footer>
+<script>
+document.querySelectorAll('[data-count]').forEach(el=>{const t=+el.dataset.count;let v=0;const step=Math.max(1,Math.round(t/40));const iv=setInterval(()=>{v+=step;if(v>=t){v=t;clearInterval(iv)}el.textContent=v.toLocaleString()},30)});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const q=document.getElementById('q');
+q.addEventListener('input',()=>{const s=q.value.trim().toLowerCase();let any=false;
+document.querySelectorAll('li.tool').forEach(li=>{const show=!s||li.dataset.name.includes(s);li.style.display=show?'':'none';if(show)any=true});
+document.querySelectorAll('section.card').forEach(sec=>{const vis=[...sec.querySelectorAll('li.tool')].some(li=>li.style.display!=='none');if(sec.querySelector('li.tool'))sec.style.display=vis?'':'none'});
+document.getElementById('noresult').hidden=any;});
+</script></body></html>
